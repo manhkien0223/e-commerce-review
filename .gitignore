@@ -1,0 +1,16 @@
+# --- File hệ thống ---
+.DS_Store
+.vscode/
+
+# --- Backend (Python) ---
+**/__pycache__/
+**/*.py[cod]
+**/venv/
+**/.env
+**/*.db
+
+# --- Frontend (Node.js/React) ---
+**/node_modules/
+**/dist/
+**/build/
+**/coverage/
